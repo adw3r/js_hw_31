@@ -1,0 +1,60 @@
+@use "bootstrap/scss/bootstrap";
+
+#data-table thead th {
+  cursor: pointer;
+  user-select: none;
+}
+
+.resize-handle {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 14px;
+  height: 14px;
+  cursor: se-resize;
+}
+
+.resize-handle::after {
+  content: "";
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid rgba(0, 0, 0, 0.35);
+  border-bottom: 2px solid rgba(0, 0, 0, 0.35);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.resizable-div {
+  display: inline-block;
+  min-width: 150px;
+  min-height: 80px;
+  width: 320px;
+  height: 160px;
+  text-align: left;
+}
+
+.editable {
+  display: none;
+  min-height: 120px
+}
+
+.editable-view {
+  text-align: left;
+  border-style: dashed
+}
